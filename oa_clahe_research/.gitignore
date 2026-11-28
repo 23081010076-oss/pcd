@@ -5,4 +5,8 @@ __pycache__/
 /aset_penelitian/bobot/
 /aset_penelitian/hasil/weights/
 /aset_penelitian/hasil/runs_terstruktur/**/*.pt
+/aset_penelitian/hasil/audit_terstruktur/
+/aset_penelitian/hasil/runs_terstruktur/pilot/pilot-*/
+/aset_penelitian/hasil/runs_terstruktur/final/
 /aset_penelitian/_arsip_lama/
+PRD.md

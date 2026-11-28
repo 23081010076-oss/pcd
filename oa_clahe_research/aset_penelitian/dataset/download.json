@@ -1,4 +1,21 @@
 {
+  "source": "Knee Osteoarthritis Dataset with Severity Grading",
+  "distribution": "Kaggle shashwatwork/knee-osteoarthritis-dataset-with-severity",
+  "distribution_author": "Shashwat Tiwari",
+  "source_url": "https://www.kaggle.com/datasets/shashwatwork/knee-osteoarthritis-dataset-with-severity",
+  "distribution_metadata_url": "https://www.kaggle.com/api/v1/datasets/view/shashwatwork/knee-osteoarthritis-dataset-with-severity",
+  "distribution_version": 1,
+  "distribution_released_at": "2021-04-08T06:50:09.45Z",
+  "distribution_license": "CC BY 4.0",
+  "metadata_verified_on": "2026-11-27",
+  "upstream": {
+    "name": "Knee Osteoarthritis Severity Grading Dataset",
+    "author": "Pingjun Chen",
+    "version": 1,
+    "doi": "10.17632/56rmx5bjcr.1",
+    "url": "https://data.mendeley.com/datasets/56rmx5bjcr/1",
+    "license": "CC BY 4.0"
+  },
   "url": "https://www.kaggle.com/api/v1/datasets/download/shashwatwork/knee-osteoarthritis-dataset-with-severity",
   "bytes": 213819666,
   "sha256": "9224efa3346c05b8cf5092cc82d847aadfb457c84dedbc3179fcf7aa7f740421"

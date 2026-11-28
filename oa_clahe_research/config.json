@@ -1,4 +1,12 @@
 {
+  "mode": "final",
+  "dataset_root": "aset_penelitian/dataset/raw",
+  "dataset_provenance": "aset_penelitian/dataset/download.json",
+  "results_dir": "aset_penelitian/hasil",
+  "weights_cache": "aset_penelitian/bobot",
+  "device": "cuda",
+  "deterministic": true,
+  "num_workers": 0,
   "scenarios": {
     "B0": null,
     "C1": 1.0,
@@ -41,12 +49,23 @@
   "epochs": 150,
   "patience": 12,
   "weights": "IMAGENET1K_V1",
+  "audit": {
+    "filename_patient_regex": "^(?P<patient_id>[0-9]{7})(?:(?P<orientation>[LR])|_[12])$",
+    "patient_metadata": null,
+    "duplicate_review": null,
+    "native_ratio_tolerance": 0.025,
+    "near_hash_distance": 7,
+    "near_duplicate_max_mae": 0.032,
+    "near_duplicate_min_correlation": 0.99,
+    "near_review_max_mae": 0.06,
+    "near_review_min_correlation": 0.97
+  },
   "pilot": {
+    "seeds": [42],
     "epochs": 1,
     "batch_size": 4,
     "train_per_class": 8,
     "val_per_class": 4
   },
-  "threads": 4,
-  "max_epochs": 150
+  "threads": 4
 }

@@ -1,8 +1,9 @@
 torch==2.9.0
 torchvision==0.24.0
-opencv-python-headless>=4.12,<6
+opencv-python-headless>=4.12,<5
 numpy>=2.2,<3
 pandas>=2.2,<4
 scikit-learn>=1.6,<2
 Pillow>=11,<13
-requests>=2.32,<3
+matplotlib>=3.10,<4
+ipykernel>=6.29,<8
